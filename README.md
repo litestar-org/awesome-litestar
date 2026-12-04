@@ -142,6 +142,7 @@ that you would normally find as third-party extensions in other frameworks.
 - [`litestar-mcp`](https://github.com/cofin/litestar-mcp) - A plugin exposing route handlers as Model Context Protocol (MCP) tools and resources for AI agents.<sup>*</sup>
 - [`litestar-socketify`](https://github.com/cofin/litestar-socketify) - A plugin for the [Socketify](https://github.com/cirospaciari/socketify.py) HTTP server.<sup>*</sup>
 - [`litestar-httpx-oauth`](https://github.com/cofin/litestar-httpx-oauth) - HTTPX OAuth integration for Litestar.<sup>*</sup>
+- [`pashe`](https://github.com/eugeneliukindev/pashe) - Caching of function results over Redis, Postgres, Memcached, SQLite or memory, with cache headers, rate limits and locks for Litestar.
 
 ### Admin
 
