@@ -244,6 +244,7 @@ that you would normally find as third-party extensions in other frameworks.
 - [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/) - Deploy using AWS.
 - [Google App Engine](https://cloud.google.com/appengine) - Deploy using GCP.
 - [Microsoft Azure App Service](https://azure.microsoft.com/en-us/products/app-service/) - Deploy using Azure.
+- [Dockhold](https://dockhold.eu/?ref=forum-github) - Deploy Litestar using Docker with fixed monthly billing.
 
 #### IaaS
 
