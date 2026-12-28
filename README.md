@@ -181,6 +181,7 @@ that you would normally find as third-party extensions in other frameworks.
 ### Other
 
 - [`interlock-cb`](https://github.com/bagowix/interlock) - A modern circuit breaker for Python with sync and async support and a [Litestar integration](https://github.com/bagowix/interlock/blob/main/docs/integrations/litestar.md).
+- [`litestar-nano-pay`](https://github.com/dhyabi2/litestar-nano-pay) - Middleware that charges route handlers in Nano (XNO) with x402-style 402 responses, priced through handler `opt` and verified against your own Nano node.
 
 #### Developer Tools
 
